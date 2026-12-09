@@ -5,5 +5,5 @@ Its very simple yet so beautiful that it could contribute as a great distrorted 
 I've used TL072 as an output buffer amplifier with non-inverting configuration with the gain of approximately 2.5 and also providing it +12 to -12V range to avoid clipping. Along with that a coupling capacitor is used of 10uF.
 In the final out, a voltage divider is used to feed it to the output source of 3.5mm or 6.5mm, preventing the damage to the speakers.
 
-The main component which is used for changing the frequency is R4 but i have limited my potentiometer till 50k and using R5 as 20k. To modify its octave we can change the value of R4... lets say for example 100k so we have to change the value of R5 as around 50K and now we are having low frequency octave.
+The main component which is used for changing the frequency is R4 but i have limited my potentiometer till 50k and using R5 as 20k. To modify its octave we can change the value of R4... lets say for example 100k so we have to change the value of R5 as around 50K and now we are having low frequency octave... well not exactly an octave but now we have low frequency band.
 
